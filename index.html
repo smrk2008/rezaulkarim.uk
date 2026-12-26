@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="S. M. Rezaul Karim, network administrator in London.">
+<title>S. M. Rezaul Karim</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css?v=2">
+</head>
+<body>
+
+<!-- ===== উপরের মেনু ও রং বাছাই ===== -->
+<header class="top">
+  <nav class="wrap">
+    <a class="logo" href="#home">RK<i>.</i></a>
+    <button type="button" class="menu-toggle" aria-expanded="false">Menu</button>
+    <div class="links">
+      <a href="#services">Services</a>
+      <a href="#experience">Experience</a>
+      <a href="#training">Training</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+  <div class="colours">
+    <div class="wrap"><span>Background colour:</span>
+      <button type="button" class="swatch" data-colour="#0d0f24" style="background:#0d0f24" title="Navy" aria-label="Navy background"></button>
+      <button type="button" class="swatch" data-colour="#0a3d62" style="background:#0a3d62" title="Blue" aria-label="Blue background"></button>
+      <button type="button" class="swatch" data-colour="#2a0f4a" style="background:#2a0f4a" title="Purple" aria-label="Purple background"></button>
+      <button type="button" class="swatch" data-colour="#0d3b2a" style="background:#0d3b2a" title="Green" aria-label="Green background"></button>
+      <button type="button" class="swatch" data-colour="#4a0f1c" style="background:#4a0f1c" title="Red" aria-label="Red background"></button>
+      <button type="button" class="swatch" data-colour="#000000" style="background:#000000" title="Black" aria-label="Black background"></button>
+      <button type="button" class="swatch" data-colour="#f8efdc" style="background:#f8efdc" title="Cream" aria-label="Cream background"></button>
+      <button type="button" class="swatch" data-colour="#ffffff" style="background:#ffffff" title="White" aria-label="White background"></button>
+      <label>Any colour <input type="color" id="custom-colour" value="#0d0f24"></label>
+    </div>
+  </div>
+</header>
+
+<!-- ===== নাম, ছবি ও পরিচিতি ===== -->
+<section id="home" class="hero">
+  <canvas id="network" aria-hidden="true">
+  </canvas>
+  <div class="wrap intro">
+    <div>
+      <p class="hello">Hello, I am
+      </p>
+      <h1>S. M. Rezaul <em>Karim</em>
+      </h1>
+      <p class="role"><span id="typed">Network Administrator</span><span class="cursor">|</span>
+      </p>
+      <p class="lead">More than 10 years in IT, repairing computers and setting up networks for schools, shops, offices and internet cafés. Based in London.
+      </p>
+      <a class="btn" href="#contact">Contact me</a> <a class="btn ghost" href="#services">My services</a>
+      <div class="social">
+        <a href="https://www.linkedin.com/in/s-m-rezaul-karim-868bb1178" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7.5 10.5V17M7.5 7.2h.01M11.5 17v-6.5M11.5 13.5c0-4 5.5-4 5.5 0V17"/></svg><span>LinkedIn</span></a>
+        <a href="https://www.facebook.com/share/1L4yXj9JRF/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 21v-8h3l.5-3.5h-3.5V7.5c0-1 .5-1.8 2-1.8H18V2.8A20 20 0 0 0 15.5 2.6C13 2.6 11 4.2 11 7v2.5H8V13h3v8z"/></svg><span>Facebook</span></a>
+        <a href="https://www.instagram.com/smrk2008" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.3 6.7h.01"/></svg><span>Instagram</span></a>
+      </div>
+    </div>
+    <div class="ring"><img src="images/photo.jpg" alt="S. M. Rezaul Karim">
+    </div>
+  </div>
+</section>
+<main class="wrap">
+
+  <!-- ===== সংখ্যা (বদলালে data-count-ও বদলান) ===== -->
+  <div class="stats">
+    <div class="reveal">
+      <b data-count="10" data-plus="+">10+</b>
+      <span>Years in IT</span>
+    </div>
+    <button type="button" class="stat reveal" aria-expanded="false" aria-controls="panel-work">
+      <b data-count="3">3</b>
+      <span>Workplaces</span>
+      <small>Click to see</small>
+    </button>
+    <button type="button" class="stat reveal" aria-expanded="false" aria-controls="panel-countries">
+      <b data-count="2">2</b>
+      <span>Countries worked in</span>
+      <small>Click to see</small>
+    </button>
+    <button type="button" class="stat reveal" aria-expanded="false" aria-controls="panel-languages">
+      <b data-count="4">4</b>
+      <span>Languages</span>
+      <small>Click to see</small>
+    </button>
+  </div>
+  <!-- সংখ্যায় ক্লিক করলে নিচের তালিকাগুলো দেখায় -->
+  <div class="panel" id="panel-work" hidden>
+    <h3>Where I have worked</h3>
+    <ul>
+      <li><strong>Digital Techno</strong><span>Computer &amp; Mobile Technician · Southall, UK · Feb 2024 – Present</span></li>
+      <li><strong>Computer City</strong><span>Computer Technician · Hamad Town, Bahrain · Jan 2020 – Dec 2022</span></li>
+      <li><strong>Aseel Computer</strong><span>Computer Technician · Hamad Town, Bahrain · May 2014 – Dec 2020</span></li>
+    </ul>
+  </div>
+  <div class="panel" id="panel-countries" hidden>
+    <h3>Countries I have worked in</h3>
+    <ul>
+      <li><strong>United Kingdom</strong><span>Digital Techno, Unit 3E Beaver Industrial Park, Southall · 2024 – Present</span></li>
+      <li><strong>Bahrain</strong><span>Computer City and Aseel Computer, Hamad Town · 2014 – 2022</span></li>
+    </ul>
+  </div>
+  <div class="panel" id="panel-languages" hidden>
+    <h3>Languages I know</h3>
+    <ul>
+      <li><strong>Bangla</strong><span>Speak, read and write</span></li>
+      <li><strong>English</strong><span>Speak, read and write</span></li>
+      <li><strong>Arabic</strong><span>Speak and read</span></li>
+      <li><strong>Hindi</strong><span>Speak</span></li>
+    </ul>
+  </div>
+
+
+  <!-- ===== সার্ভিস ===== -->
+  <section id="services">
+    <h2 class="reveal">What I <em>can do</em>
+    </h2>
+    <div class="grid">
+      <article class="card reveal">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></svg>
+        </div>
+        <h3>Computers and laptops
+        </h3>
+        <ul>
+          <li>Assembly and installation
+          </li>
+          <li>Laptop servicing
+          </li>
+          <li>Windows desktop and server setup
+          </li>
+          <li>Hard disk partitioning
+          </li>
+        </ul>
+      </article>
+      <article class="card reveal">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9a15 15 0 0 1 20 0M5.5 12.5a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0"/><circle cx="12" cy="19.5" r="1"/></svg>
+        </div>
+        <h3>Networks and internet
+        </h3>
+        <ul>
+          <li>Local area network (LAN) setup
+          </li>
+          <li>Router and access point configuration
+          </li>
+          <li>Internet setup and troubleshooting
+          </li>
+          <li>Printers and scanners on the network
+          </li>
+        </ul>
+      </article>
+      <article class="card reveal">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 6a4 4 0 0 0 4.9 4.9L11 19.3A2.1 2.1 0 0 1 8 16.3l8.4-8.4M14.5 6a4 4 0 0 1 4-1l-2.5 2.5 1 2 2 1 2.5-2.5a4 4 0 0 1-2.1 3"/></svg>
+        </div>
+        <h3>Repairs and support
+        </h3>
+        <ul>
+          <li>Hardware troubleshooting
+          </li>
+          <li>Operating system and software faults
+          </li>
+          <li>Virus removal
+          </li>
+          <li>All types of printer repair
+          </li>
+        </ul>
+      </article>
+      <article class="card reveal">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18.5h2"/></svg>
+        </div>
+        <h3>Mobile, tablet and console service</h3>
+        <ul>
+          <li>Mobile phone repair</li>
+          <li>Tablet repair</li>
+          <li>iPad repair</li>
+          <li>PlayStation service</li>
+        </ul>
+      </article>
+      <article class="card reveal">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.5 11h10l2.5-8H6"/><circle cx="9" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg>
+        </div>
+        <h3>Buying advice and supply
+        </h3>
+        <ul>
+          <li>Computer system sales
+          </li>
+          <li>Cost-effective component buying
+          </li>
+          <li>Professional software installation
+          </li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== কাজের অভিজ্ঞতা ===== -->
+  <section id="experience">
+    <h2 class="reveal">Work <em>experience</em>
+    </h2>
+    <ol class="timeline">
+      <li class="reveal"><span class="date">Feb 2024 – Present</span>
+        <h3>Computer &amp; Mobile Technician
+        </h3>
+        <p>Digital Techno · Southall, UK · Full time
+        </p>
+      </li>
+      <li class="reveal"><span class="date">Jan 2020 – Dec 2022</span>
+        <h3>Computer Technician
+        </h3>
+        <p>Computer City · Hamad Town, Bahrain · Full time
+        </p>
+      </li>
+      <li class="reveal"><span class="date">May 2014 – Dec 2020</span>
+        <h3>Computer Technician
+        </h3>
+        <p>Aseel Computer · Hamad Town, Bahrain
+        </p>
+      </li>
+    </ol>
+  </section>
+  <section>
+
+    <!-- ===== প্রজেক্ট ===== -->
+    <h2 class="reveal">Project <em>highlights</em>
+    </h2>
+    <div class="grid two">
+      <article class="card reveal">
+        <h3>School computer lab
+        </h3>
+        <p>Bought the components, then assembled and set up the computer lab for a government higher secondary school.
+        </p>
+      </article>
+      <article class="card reveal">
+        <h3>Business networks
+        </h3>
+        <p>Set up local area networks for schools, retailers and offices, and LAN and internet for internet cafés.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== সার্টিফিকেট ও ট্রেনিং ===== -->
+  <section id="training">
+    <h2 class="reveal">Certificates and <em>training</em>
+    </h2>
+    <article class="featured reveal">
+      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="2.5" y="16" width="6" height="5" rx="1"/><rect x="15.5" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M5.5 16v-4h13v4"/></svg>
+      </div>
+      <div><span class="year">2013</span>
+        <h3>CCNA: Cisco Certified Network Associate
+        </h3>
+        <p>New Horizons, Bangladesh
+        </p>
+        <ul class="chips">
+          <a class="btn ghost" href="#services">Cisco routers</a>
+          <a class="btn ghost" href="#services">Networking</a>
+          <a class="btn ghost" href="#services">Kali Linux</a>
+          <a class="btn ghost" href="#services">Windows Server</a>
+          <a class="btn ghost" href="#services">Amazon Web Services (AWS)</a>
+          <a class="btn ghost" href="#services">Web development</a>
+          <a class="btn ghost" href="#services">Python programming</a>
+        </ul>
+      </div>
+    </article>
+
+    <!-- ===== সার্টিফিকেট ও ট্রেনিং ===== -->
+    <br>
+    <article class="featured reveal">
+      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="2.5" y="16" width="6" height="5" rx="1"/><rect x="15.5" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M5.5 16v-4h13v4"/></svg>
+      </div>
+      <div><span class="year">2013</span>
+        <h3>Technical and other skills</h3>
+        <p>New Horizons, Bangladesh</p>
+        <ul class="chips">
+          <li>Microsoft Word</li>
+          <li>Microsoft Excel</li>
+          <li>Photoshop</li>
+          <li>Illustrator</li>
+          <li>After Effects</li>
+          <li>Premiere Pro</li>
+        </ul>
+      </div>
+    </article>
+    <!-- ===== End ===== -->
+
+    <article class="courses reveal">
+      <header>
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="1.5"/><rect x="3" y="13" width="18" height="7" rx="1.5"/><path d="M7 7.5h.01M7 16.5h.01"/></svg>
+        </div>
+        <div><span class="year">2013</span>
+          <h3>Windows Server and Microsoft courses
+          </h3>
+        </div>
+      </header>
+      <ul>
+        <li><b>Server 2008</b><span>Network Administrator</span>
+        </li>
+        <li><b>6292A</b><span>Installing and Configuring Windows 7 Client</span>
+        </li>
+        <li><b>6421A</b><span>Configuring and Troubleshooting a Windows Server 2008 Network Infrastructure</span>
+        </li>
+        <li><b>6425A</b><span>Configuring and Troubleshooting Windows Server 2008 Active Directory Domain Services</span>
+        </li>
+        <li><b>6426A</b><span>Configuring and Troubleshooting Identity and Access Solutions with Windows Server 2008 Active Directory</span>
+        </li>
+      </ul>
+    </article>
+    <div class="certs">
+      <article class="cert reveal">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>
+        </div>
+        <span class="year">2016</span>
+        <h3>Web development
+        </h3>
+        <p>HTML, CSS, JavaScript, jQuery and WordPress<br>WAP Institute, India
+        </p>
+      </article>
+      <article class="cert reveal">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11.5V16c3 3 9 3 12 0v-4.5M22 9v6"/></svg>
+        </div>
+        <span class="year">2013</span>
+        <h3>A+ and software
+        </h3>
+        <p>A+, Adobe CC and Microsoft Office
+        </p>
+      </article>
+      <article class="cert reveal">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11.5V16c3 3 9 3 12 0v-4.5M22 9v6"/></svg>
+        </div>
+        <span class="year">2004</span>
+        <h3>Diploma in Computer Science &amp; Technology
+        </h3>
+        <p>IBIT
+        </p>
+      </article>
+    </div>
+  </section>
+  <section>
+    <!-- ===== অন্যান্য দক্ষতা ===== -->
+  <div style="padding: 0;">
+  <section id="about">
+    
+    </h2>
+    <ul class="tags reveal">
+      
+      
+      
+    </ul>
+  </section>
+</div>
+
+    <!-- ===== শিক্ষা ===== -->
+    <br></br>
+    <h2 class="reveal">My <em>Education</em>
+    </h2>
+    <ul class="mini">
+      <li class="reveal"><b>2027</b>
+        <div><strong>Study in Computing (BSc) With Foundation</strong><span>BathSpa University, Canary Wharf, UK</span>
+        </div>
+      </li>
+      <li class="reveal"><b>2026</b>
+        <div><strong>Complete  Level 3 Computer Foundation</strong><span>BathSpa University, Canary Wharf, UK</span>
+        </div>
+      </li>
+      <li class="reveal"><b>2025</b>
+        <div><strong>Level 3 Diploma in Business Management</strong><span>Innova Academy, UK</span>
+        </div>
+      </li>
+      
+    </ul>
+  </section>
+
+  
+  <section>
+
+    <!-- ===== কমিউনিটি কাজ ===== -->
+    <h2 class="reveal">Community <em>work</em>
+    </h2>
+    <ul class="mini">
+      <li class="reveal"><b>Vice President</b>
+        <div><strong><a class="org" href="https://fightforrightsinternational.org/" target="_blank" rel="noopener">Fight for Rights International ↗</a></strong><span>International human rights organisation, UK</span>
+        </div>
+      </li>
+      <li class="reveal"><b>Vice President</b>
+        <div><strong><a class="org" href="https://eri4h.org/" target="_blank" rel="noopener">Equal Rights International ↗</a></strong><span>International human rights organisation, UK</span>
+        </div>
+      </li>
+      <li class="reveal"><b>Assistant Secretary General</b>
+        <div><strong>Peace for Bangladesh</strong><span>International human rights organisation, UK</span>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ===== যোগাযোগ: ফোন, ইমেইল, ঠিকানা ===== -->
+  <section id="contact">
+    <h2 class="reveal">Get in <em>touch</em>
+    </h2>
+    <div class="social" style="margin-bottom:16px">
+      <a href="tel:+447757737797" aria-label="Call"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span>Call</span></a>
+      <a href="https://wa.me/447979274341" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.6-4.8A9 9 0 1 1 8 19.5z"/><path d="M9 8c-1 1-.5 3 1.5 5s4 2.8 5.2 1.6l.3-1.1-2.2-1-1 1c-1-.4-2.1-1.500-2.6-2.6l1-1-1-2.2z"/></svg><span>WhatsApp</span></a>
+      <a href="mailto:smrk2008@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Email</span></a>
+    </div>
+        <ul class="contact-list">
+      <li><span>Bethnal Green, London, UK</span></li>
+    </ul>
+    <div class="social">
+      <a href="https://www.linkedin.com/in/s-m-rezaul-karim-868bb1178" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7.5 10.5V17M7.5 7.2h.01M11.5 17v-6.5M11.5 13.5c0-4 5.5-4 5.5 0V17"/></svg><span>LinkedIn</span></a>
+      <a href="https://www.facebook.com/share/1L4yXj9JRF/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 21v-8h3l.5-3.5h-3.5V7.5c0-1 .5-1.8 2-1.8H18V2.8A20 20 0 0 0 15.5 2.6C13 2.6 11 4.2 11 7v2.5H8V13h3v8z"/></svg><span>Facebook</span></a>
+      <a href="https://www.instagram.com/smrk2008" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.3 6.7h.01"/></svg><span>Instagram</span></a>
+    </div>
+  </section>
+  <footer>© 2026 S. M. Rezaul Karim
+  </footer>
+</main>
+<button type="button" id="top-button" hidden>Top</button>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js">
+</script>
+<script src="js/script.js?v=2">
+</script>
+</body>
+</html>
